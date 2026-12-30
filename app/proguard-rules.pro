@@ -1,0 +1,5 @@
+-keep class com.k2fsa.sherpa.onnx.** { *; }
+-keep class ai.onnxruntime.** { *; }
+-keep class com.voicebox.tts.data.model.** { *; }
+-keepattributes *Annotation*
+-dontwarn fi.iki.elonen.**

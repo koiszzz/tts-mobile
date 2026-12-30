@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">声匣 TTS</string>
+    <string name="tts_engine_name">声匣 TTS（本地离线引擎）</string>
+</resources>
